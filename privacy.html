@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TabHarbor privacy policy</title>
+  <link rel="stylesheet" href="ui.css">
+  <style>
+    body { padding: 40px 20px 80px; font-size: 15px; line-height: 1.6; }
+    main { max-width: 720px; margin: 0 auto; }
+    h1 { font-size: 26px; letter-spacing: -.02em; margin-bottom: 4px; }
+    h2 { font-size: 17px; margin-top: 28px; }
+    td, th { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>TabHarbor privacy policy</h1>
+  <p class="muted">Effective date: December 14, 2026</p>
+
+  <p>TabHarbor is a browser extension that limits how many tabs you keep open, closes duplicate tabs,
+  and saves groups of tabs as sessions. This policy explains what the extension handles and where it goes.
+  The short version: your tabs and sessions stay in your browser. TabHarbor has no server, no analytics,
+  no ads and no tracking.</p>
+
+  <h2>What TabHarbor reads</h2>
+  <p>To count tabs, find duplicates and save sessions, the extension reads the address (URL), title, pinned
+  state and icon address of your open tabs using Chrome's <code>tabs</code> permission. It does not read the
+  content of any web page, your keystrokes, form data, passwords or cookies.</p>
+
+  <h2>Where your data is stored</h2>
+  <table>
+    <tr><th>Data</th><th>Where</th></tr>
+    <tr><td>Saved sessions and automatic backups (tab URLs, titles, icons)</td><td>Your computer only, in Chrome's local extension storage.</td></tr>
+    <tr><td>Settings (tab limit, options)</td><td>Chrome sync storage, so your settings follow you if you use Chrome Sync. Chrome Sync is operated by Google under Google's privacy policy.</td></tr>
+    <tr><td>The most recently blocked tab address</td><td>Your computer only, so you can reopen it. It is removed when you reopen or dismiss it.</td></tr>
+  </table>
+  <p>Site icons in the popup are shown through Chrome's built-in favicon cache, so the extension does not
+  contact websites to load them.</p>
+
+  <h2>Payments (TabHarbor Pro)</h2>
+  <p>If you choose to buy TabHarbor Pro, checkout and license checks are handled by ExtensionPay
+  (extensionpay.com), with card payments processed by Stripe. When you pay or log in, ExtensionPay
+  receives the email address you enter and your payment details are handled by Stripe; TabHarbor itself
+  never sees your card number. To check whether Pro is active, the extension sends an anonymous
+  installation key to ExtensionPay. No tab, URL or session data is ever sent. See
+  <a href="https://extensionpay.com/privacy">ExtensionPay's privacy policy</a> and
+  <a href="https://stripe.com/privacy">Stripe's privacy policy</a>.</p>
+  <p>If you never open the upgrade page, the extension only contacts ExtensionPay to check Pro status,
+  and it makes no other network requests.</p>
+
+  <h2>Sharing and selling</h2>
+  <p>We do not sell, rent or share your data. We do not use it for advertising, credit decisions or any
+  purpose unrelated to the extension's features. Use of data follows the Chrome Web Store User Data Policy,
+  including the Limited Use requirements.</p>
+
+  <h2>Export and deletion</h2>
+  <p>Pro users can export sessions to a file. You can delete any session from the popup at any time.
+  Removing the extension deletes all of its locally stored data.</p>
+
+  <h2>Children</h2>
+  <p>TabHarbor is a general productivity tool and is not directed at children under 13.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be published with the extension's next update and the
+  effective date above will change.</p>
+
+  <h2>Contact</h2>
+  <p>Questions: use the support link on the TabHarbor Chrome Web Store page.</p>
+</main>
+</body>
+</html>
